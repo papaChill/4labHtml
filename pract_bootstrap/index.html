@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторная работа Bootstrap</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="CSS/style.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.1.0/mdb.min.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </head>
+<body >
+
+  <header >
+    <nav class="navbar navbar-expand-md bg-dark navbar-light" >
+    <!-- Заголовок -->
+      <a class="navbar-brand text-success" href="#">Самые быстрые автомобили</a>  
+
+        <!-- Кнопка для свернутого меню -->
+      <button 
+        class="navbar-toggler bg-light" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#menu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+        <!-- меню -->
+      <div class="collapse navbar-collapse justify-content-end" id="menu">
+
+        <ul class="navbar-nav ">
+          <li class="nav-item">
+            <a class="nav-link active text-success" href="#">Главная</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-success" href="C:/Users/papachill/Desktop/html/table.html">Таблица</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-success" href="C:/Users/papachill/Desktop/html/car.html">Описание</a>
+          </li>
+        </ul>
+
+        <!-- форма для поиска -->
+        <form  class="d-flex">
+            <input class="form-control" type="text" placeholder="Найти">
+            <button class="btn btn-outline-success " type="submit">Найти</button>
+        </form>
+      </div>
+      
+    </nav>
+
+  </header>
+
+    
+  <main class="container">
+    <!-- Галерея -->
+    <div class="row gy-3 gx-1 mt-2 text-center">
+      <div class="col-lg-2 col-md-4 col-6">
+        <div
+          class="bg-image hover-overlay shadow-1-strong rounded hover-zoom"
+          data-mdb-ripple-init
+          data-mdb-ripple-color="light"
+          >
+          <img class="gallery-img object-fit-cover" src="picturess/111.png" alt="">
+          <a href="C:/Users/papachill/Desktop/html/car.html">
+            <div class="mask" style="background-color: hsla(0, 0%, 98%, 0.2)"></div>
+          </a>
+        </div>        
+      </div>
+      <div class="col-lg-2 col-md-4 col-6">
+        <div
+          class="bg-image hover-overlay shadow-1-strong rounded hover-zoom"
+          data-mdb-ripple-init
+          data-mdb-ripple-color="light"
+          >
+          <img class="gallery-img object-fit-cover" src="picturess/222.png" alt="">
+          <a href="#!">
+            <div class="mask" style="background-color: hsla(0, 0%, 98%, 0.2)"></div>
+          </a>
+        </div>
+      </div>
+      <div class=" col-lg-4 col-md-4 col-12">
+        <div
+          class="bg-image hover-overlay shadow-1-strong rounded hover-zoom"
+          data-mdb-ripple-init
+          data-mdb-ripple-color="light"
+          >
+          <img class="gallery-img object-fit-cover" src="picturess/555.png" alt="">
+          <a href="#!">
+            <div class="mask" style="background-color: hsla(0, 0%, 98%, 0.2)"></div>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <div
+          class="bg-image hover-overlay shadow-1-strong rounded hover-zoom"
+          data-mdb-ripple-init
+          data-mdb-ripple-color="light"
+          >
+          <img class="gallery-img object-fit-cover" src="picturess/444.png" alt="">
+          <a href="#!">
+            <div class="mask" style="background-color: hsla(0, 0%, 98%, 0.2)"></div>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <div
+          class="bg-image hover-overlay shadow-1-strong rounded hover-zoom"
+          data-mdb-ripple-init
+          data-mdb-ripple-color="light"
+          >
+          <img class="gallery-img object-fit-cover" src="picturess/333.png" alt="">
+          <a href="#!">
+            <div class="mask" style="background-color: hsla(0, 0%, 98%, 0.2)"></div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    
+        <div class="container py-4">
+            <div class="row gy-4 text-center">
+
+                <div class="col-xl-2 col-md-4 col-6 text-center">
+                    <div class="rounded-circle overflow-hidden border border-danger border-2 m-auto mainImgRound">
+                        <img src="picturess/111.png" alt="Ferrari" class="mainImgRound object-fit-cover">
+                    </div>
+                    <h6 class="text-primary-emphasis fw-bold mt-2 mb-1">Ferrari</h6>
+                    <p class="small text-muted mb-2">
+                        Скорость и стиль
+                    </p>
+                    <a href="C:/Users/papachill/Desktop/html/car.html" class="btn btn-success py-0">Подробнее»</a>
+                </div>
+                
+                <div class="col-xl-3 col-md-4 col-6 text-center">
+                    <div class="rounded-circle overflow-hidden border border-danger border-2 mx-auto mainImgRound">
+                        <img src="picturess/222.png" alt="Bugatti" class="mainImgRound object-fit-cover">
+                    </div>
+                    <h6 class="text-primary-emphasis fw-bold mt-2 mb-1">Bugatti</h6>
+                    <p class="small text-muted mb-2">
+                        Эталон мощности
+                    </p>
+                    <a href="#" class="btn btn-success py-0">Подробнее»</a>
+                </div>
+                
+                <div class="col-xl-2 col-md-4 col-6 text-center">
+                    <div class="rounded-circle overflow-hidden border border-danger border-2 mx-auto mainImgRound">
+                        <img src="picturess/555.png" alt="Koenigsegg" class="mainImgRound object-fit-cover">
+                    </div>
+                    <h6 class="text-primary-emphasis fw-bold mt-2 mb-1">Koenigsegg</h6>
+                    <p class="small text-muted mb-2">
+                        Шведская мощь
+                    </p>
+                    <a href="#" class="btn btn-success py-0">Подробнее»</a>
+                </div>
+
+                <div class="col-xl-3 col-md-6 col-6 text-center">
+                    <div class="rounded-circle overflow-hidden border border-danger border-2 mx-auto mainImgRound">
+                        <img src="picturess/444.png" alt="Lada" class="mainImgRound object-fit-cover">
+                    </div>
+                    <h6 class="text-primary-emphasis fw-bold mt-2 mb-1">Lada</h6>
+                    <p class="small text-muted mb-2">
+                        Народный выбор
+                    </p>
+                    <a href="#" class="btn btn-success py-0">Подробнее»</a>
+                </div>
+
+                <div class="col-xl-2 col-md-6 col-12 text-center">
+                    <div class="rounded-circle overflow-hidden border border-danger border-2 mx-auto mainImgRound">
+                        <img src="picturess/333.png" alt="Lamborghini" class="mainImgRound object-fit-cover">
+                    </div>
+                    <h6 class="text-primary-emphasis fw-bold mt-2 mb-1">Lamborghini</h6>
+                    <p class="small text-muted mb-2">
+                        Итальянская страсть
+                    </p>
+                    <a href="#" class="btn btn-success py-0">Подробнее»</a>
+                    
+                </div>
+            </div>
+        </div>
+
+    <hr>
+    <!-- Основной контент -->
+      <div class="row ">
+          <div class="col col-md-9 order-2">
+              <h2 class="text-md-start text-center">
+                Ferrari <span class="text-muted">812 Superfast</span>
+              </h2>
+              <p class="lead">
+                Флагманский V12 с мощностью 800 л.с., разгон до 100 км/ч за 2.9 секунды. Итальянская классика и инженерное совершенство. 
+                Модель создана для тех, кто ценит сочетание высокой динамики и непревзойдённого драйверского опыта.
+              </p>
+              
+          </div>
+          <div class="col-md-3 order-1 text-center">
+              <img class="img-fluid img-thumbnail" src="picturess/111.png" alt="">
+          </div>
+      </div>
+  <hr>
+      <div class="row">
+          
+          <div class="col col-md-9">
+              <h2 class="text-md-end text-center">
+                Koenigsegg <span class="text-muted">Agera R</span>
+              </h2>
+              <p class="lead text-md-end">
+                Шведский гиперкар мощностью более 1100 л.с., известный своими мировыми рекордами скорости и уникальным дизайном. 
+                Этот инженерный шедевр разгоняется до 100 км/ч за 2.8 секунды и способен работать на биотопливе.
+              </p>
+              
+              
+          </div>
+          <div class="col-md-3 text-center">
+              <img class="img-fluid img-thumbnail" src="picturess/555.png" alt="">
+          </div>
+      </div>
+  <hr>
+      <div class="row">
+          <div class="col-md-9 order-2">
+              <h2 class="text-md-start text-center">
+                Lamborghini <span class="text-muted">Aventador</span>
+              </h2>
+              <p class="lead">
+                700 л.с., двигатель V12, кузов из углеволокна и безупречная аэродинамика — мощь и стиль в одном кузове. 
+                Aventador не просто впечатляет цифрами — он дарит ощущение настоящего суперкара, где каждая деталь работает на максимальную производительность.
+              </p>
+              
+              
+          </div>
+          <div class="col col-md-3 order-1 text-center">
+              <img class="img-fluid img-thumbnail" src="picturess/333.png" alt="">
+          </div>
+      </div>
+  <hr>
+  </main>
+
+  <footer class="container text-center">
+      <p>Группа: Б9123-09.03.04 (2 пг)  |  2025 г.  |  Троянов М.Е.</p>
+  </footer>
+
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.1.0/mdb.umd.min.js"></script>
+</body>
+</html>

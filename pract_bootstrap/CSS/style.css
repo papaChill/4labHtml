@@ -1,0 +1,25 @@
+.lead {
+    text-align: justify;
+}
+.gallery-img{
+    height: 180px;   
+    width: 100%;
+}
+.mainImgRound{
+    width: 80px; 
+    height: 80px;
+}
+
+@media (max-width: 768px) {
+    .lead {
+        font-size: 1rem;
+    }
+}
+
+.navbar-nav .active {
+    color: #00ff00; 
+    font-weight: bold;
+    width: 77px;
+    border-bottom: 2px solid #198754; 
+    /* #198754 */
+}
